@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: a2mirecao2-simulador
+    runtime: python
+    plan: free
+    branch: main
+    rootDir: site
+    buildCommand: pip install scikit-learn==1.9.1 pandas==3.0.5 numpy==2.5.3 joblib==1.6.0 flask==3.1.3 gunicorn==27.0.1
+    startCommand: gunicorn --bind 0.0.0.0:$PORT --workers 1 --timeout 180 app:app
+    healthCheckPath: /
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.13.18"
