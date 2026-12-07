@@ -1,0 +1,18 @@
+{
+  "jogos": {
+    "url": "https://raw.githubusercontent.com/martj42/international_results/ca84241bb3eed854a1956a2fab442fe4daad40dd/results.csv",
+    "linhas": 50093
+  },
+  "ranking": {
+    "url": "https://raw.githubusercontent.com/Dato-Futbol/fifa-ranking/6916929cc8fbf3bc49a4d21a9670e5992e6a738b/ranking_fifa_historical.csv",
+    "linhas": 67894
+  },
+  "pib": {
+    "url": "https://raw.githubusercontent.com/datasets/gdp/2b7f909267ab6567601808f316a38e915e01c47b/data/gdp.csv",
+    "linhas": 14811
+  },
+  "populacao": {
+    "url": "https://raw.githubusercontent.com/datasets/population/89691a9bf36a2fb049eecedd6414d6324413d4c9/data/population.csv",
+    "linhas": 17460
+  }
+}
